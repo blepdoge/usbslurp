@@ -8,7 +8,7 @@ Instead of relying on volatile Registry hives, USB Slurp aggressively parses the
 * **Intelligent resolution:** automatically downloads and caches the canonical `linux-usb.org` master hardware dictionary to resolve hex Vendor/Product IDs into plain English. To update, delete the cache file and run the script again :)
 * **Custom Foverrides:** for any blind spots, uses a local `custom_usb.ids` file to explicitly catch undocumented hardware
 * **Stateful deduplication:** Uses a memory cache to link orphaned teardown events (like logical volume disconnects) back to their physical parent hardware, squashing redundant entries.
-* **CSV Export:** Generates CSV file for incident reporting.
+* **CSV Export:** Generates CSV file for incident reporting. Timestamps are given in UTC.
 
 
 ## Prerequisites
