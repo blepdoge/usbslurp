@@ -10,7 +10,6 @@ Instead of relying on volatile Registry hives, USB Slurp aggressively parses the
 * **Stateful deduplication:** Uses a memory cache to link orphaned teardown events (like logical volume disconnects) back to their physical parent hardware, squashing redundant entries.
 * **CSV Export:** Generates CSV file for incident reporting.
 
----
 
 ## Prerequisites
 
@@ -22,7 +21,6 @@ USB Slurp is built entirely on native Python libraries, with the exception of th
 **2. Standard library imports used :**
 * `argparse`, `ctypes`, `os`, `re`, `sys`, `urllib.request`, `xml.etree.ElementTree`, `datetime`, `csv`
 
----
 
 ## Usage
 
@@ -46,7 +44,6 @@ Add the `-o` flag to simultaneously print the timeline to the console and save i
 
 `python usbslurp-v3.py -f suspect_machine.evtx -o timeline_report.csv`
 
----
 
 ## Configuration Files
 
