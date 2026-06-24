@@ -1,0 +1,18 @@
+# Custom Forensic USB ID Overrides
+# Format matches standard usb.ids: 4-hex-char VID, followed by tab+4-hex-char PID
+
+303a  Espressif Systems
+	1001  ESP32 Series JTAG/Serial Debug
+	4001  ESP32 Series USB OTG
+346d  Shenzhen SanDiYiXin Electronic Co.,LTD
+	5678  Disk 2.0
+046d  Logitech, Inc.
+	c09b  G Pro X Superlight 2 (Wired Mode)
+	c54d  G Pro X Superlight 2 Lightspeed Receiver
+8087  Intel Corp.
+	0ac2  Integrated Sensor Hub (ISH)
+059f  LaCie, Ltd
+	1070  Porsche Design Mobile Drive
+046a  Cherry GmbH
+	c125  KW 9200 Mini Keyboard (Wired Mode)
+	c127  KW 9200 Mini Keyboard (RF Receiver)
