@@ -106,7 +106,7 @@ def lookup_usb_db(target_vid, target_pid=None):
 
 
 def parse_hardware_ids(device_str):
-    """Universal extractor that works on raw EVTX strings and Registry paths alike."""
+    """Extracts the HWIDs and PIDs from the EVTX files"""
     vid_match = re.search(r"VID_([0-9A-Fa-f]{4})", device_str, re.IGNORECASE)
     pid_match = re.search(r"PID_([0-9A-Fa-f]{4})", device_str, re.IGNORECASE)
     return (
@@ -256,7 +256,7 @@ def process_universal_timeline(offline_file=None, output_csv=None):
 
         # Render clean output table
         print(
-            f"\n{'Timestamp (UTC)':<22} {'Event State':<15} {'Verified Brand':<28} {'Device Architecture / Profile'}"
+            f"\n{'Timestamp (UTC)':<22} {'Event state':<15} {'Verified brand':<28} {'Device profile'}"
         )
         print("=" * 125)
         for item in merged_timeline:
@@ -273,9 +273,9 @@ def process_universal_timeline(offline_file=None, output_csv=None):
                     writer.writerow(
                         [
                             "Timestamp (UTC)",
-                            "Event State",
-                            "Verified Brand",
-                            "Device Architecture / Profile",
+                            "Event state",
+                            "Verified brand",
+                            "Device profile",
                         ]
                     )
                     for item in merged_timeline:
